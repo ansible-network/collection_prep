@@ -68,7 +68,7 @@ def rst_ify(text):
     """
     text = _ITALIC.sub(r"*\1*", text)
     text = _BOLD.sub(r"**\1**", text)
-    text = _MODULE.sub(r":ref:`\1 <\1_module>`", text)
+    text = _MODULE.sub(r"``\1``", text)
     text = _LINK.sub(r"`\1 <\2>`_", text)
     text = _URL.sub(r"\1", text)
     text = _CONST.sub(r"``\1``", text)
