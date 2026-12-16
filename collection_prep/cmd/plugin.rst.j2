@@ -221,16 +221,16 @@ See Also
 
 {% for item in seealso %}
 {%   if item.module is defined and item.description is defined %}
-   :ref:`@{ item.module }@_module`
+   ``@{ item.module }@``
        @{ item.description | rst_ify }@
 {%   elif item.module is defined %}
-   :ref:`@{ item.module }@_module`
+   ``@{ item.module }@``
       The official documentation on the **@{ item.module }@** module.
 {%   elif item.name is defined and item.link is defined and item.description is defined %}
    `@{ item.name }@ <@{ item.link }@>`_
        @{ item.description | rst_ify }@
 {%   elif item.ref is defined and item.description is defined %}
-   :ref:`@{ item.ref }@`
+   ``@{ item.ref }@``
        @{ item.description | rst_ify }@
 {%   endif %}
 {% endfor %}
